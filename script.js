@@ -170,6 +170,19 @@ function login(email, password) {
 
 function logout() {
     localStorage.removeItem('currentUser');
+    
+    document.getElementById('loginForm').reset();
+    document.getElementById('signupForm').reset();
+    document.getElementById('loginMessage').classList.remove('error', 'success');
+    document.getElementById('loginMessage').style.display = 'none';
+    document.getElementById('signupMessage').classList.remove('error', 'success');
+    document.getElementById('signupMessage').style.display = 'none';
+    
+    document.querySelector('.auth-tab[data-tab="login"]').classList.add('active');
+    document.querySelector('.auth-tab[data-tab="signup"]').classList.remove('active');
+    document.getElementById('loginForm').classList.add('active');
+    document.getElementById('signupForm').classList.remove('active');
+    
     showPage('landing');
     document.getElementById('navbar').classList.remove('visible');
 }
