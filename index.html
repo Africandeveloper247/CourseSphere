@@ -18,7 +18,102 @@
         </div>
     </nav>
 
-    <div id="authPage" class="page active">
+    <div id="landingPage" class="page active">
+        <nav class="landing-navbar">
+            <div class="nav-container">
+                <div class="nav-logo">EduLearn</div>
+                <div class="landing-nav-links">
+                    <a href="#features" class="landing-link">Features</a>
+                    <button class="btn btn-outline btn-small" onclick="showPage('auth')">Login</button>
+                    <button class="btn btn-primary btn-small" onclick="showPage('auth')">Get Started</button>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Learn Without Limits</h1>
+                <p class="hero-subtitle">Access quality courses in technology, business, design, and more. Start your learning journey today.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="showPage('auth')">Start Learning Free</button>
+                    <button class="btn btn-outline btn-large" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">Explore Courses</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">6+</div>
+                        <div class="stat-text">Expert Courses</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-text">Free Access</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-text">Learn Anytime</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Why Choose EduLearn?</h2>
+                <p class="section-subtitle">Everything you need to master new skills and advance your career</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Diverse Courses</h3>
+                        <p>From web development to data science, explore courses across multiple disciplines</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Track Progress</h3>
+                        <p>Monitor your learning journey with personalized dashboards and completion tracking</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Learn at Your Pace</h3>
+                        <p>Access courses anytime, anywhere. Learn on your schedule, at your own speed</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h3>Expert Instructors</h3>
+                        <p>Learn from experienced professionals in their respective fields</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✅</div>
+                        <h3>Structured Learning</h3>
+                        <p>Follow well-organized lesson plans designed for effective learning</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎓</div>
+                        <h3>Skill Development</h3>
+                        <p>Build practical skills that advance your career and personal growth</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2 class="cta-title">Ready to Start Learning?</h2>
+                <p class="cta-subtitle">Join EduLearn today and unlock your potential</p>
+                <button class="btn btn-primary btn-large" onclick="showPage('auth')">Get Started Now</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">EduLearn</div>
+                    <p class="footer-text">Empowering learners worldwide</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="authPage" class="page">
         <div class="auth-container">
             <div class="auth-card">
                 <h1 class="auth-title">Welcome to EduLearn</h1>
