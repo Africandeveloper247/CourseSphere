@@ -2,10 +2,12 @@
 
 ## Overview
 
-EduLearn is a functional e-learning web app prototype that allows users to browse courses, view course details, and mark courses as completed. The application is built as a single-page application (SPA) using vanilla JavaScript, HTML, and CSS, with no backend server. The platform features user authentication (client-side with localStorage), course browsing with 6 sample courses, detailed course views with lesson lists, enrollment functionality, completion tracking, and a personalized dashboard showing progress statistics.
+EduLearn is a functional e-learning web app prototype that allows users to browse courses, view course details, and mark courses as completed. The application is built as a single-page application (SPA) using vanilla JavaScript, HTML, and CSS, with no backend server. The platform features a professional landing page, user authentication (client-side with localStorage), course browsing with 6 sample courses, detailed course views with lesson lists, enrollment functionality, completion tracking, and a personalized dashboard showing progress statistics.
 
 ## Recent Changes (October 4, 2025)
 
+- Added professional landing page with hero section, feature highlights, stats, and call-to-action buttons
+- Updated navigation flow: visitors see landing page first, then can sign up or login
 - Created complete e-learning platform prototype with user authentication
 - Implemented course catalog with 6 diverse courses (Web Dev, Python, Data Science, Digital Marketing, Mobile Dev, Graphic Design)
 - Added detailed course view showing instructor, duration, level, and lesson list
@@ -31,8 +33,10 @@ Preferred communication style: Simple, everyday language.
 - **Cons**: Limited scalability, client-side only state management
 
 **Component Structure**
+- Landing page with hero section, features showcase, stats, and CTAs
 - Authentication page with login/signup forms
 - Course listing page displaying available courses
+- Course detail page with lesson list and enrollment/completion actions
 - Dashboard page showing enrolled courses and progress
 - **Rationale**: Logical separation of concerns matching user workflows
 - **Pros**: Clear user journeys, easy to understand and maintain
