@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Online Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">EduLearn</div>
+            <div class="nav-links" id="navLinks">
+                <a href="#" class="nav-link" data-page="courses">Courses</a>
+                <a href="#" class="nav-link" data-page="dashboard">My Dashboard</a>
+                <a href="#" class="nav-link" id="logoutBtn">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="authPage" class="page active">
+        <div class="auth-container">
+            <div class="auth-card">
+                <h1 class="auth-title">Welcome to EduLearn</h1>
+                <p class="auth-subtitle">Start your learning journey today</p>
+                
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="signup">Sign Up</button>
+                </div>
+
+                <form id="loginForm" class="auth-form active">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <div class="form-message" id="loginMessage"></div>
+                </form>
+
+                <form id="signupForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+                        <input type="text" id="signupName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email</label>
+                        <input type="email" id="signupEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Sign Up</button>
+                    <div class="form-message" id="signupMessage"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="coursesPage" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Available Courses</h1>
+                <p>Choose from our selection of courses to start learning</p>
+            </div>
+            <div class="courses-grid" id="coursesGrid"></div>
+        </div>
+    </div>
+
+    <div id="courseDetailPage" class="page">
+        <div class="container">
+            <div class="course-detail" id="courseDetail"></div>
+        </div>
+    </div>
+
+    <div id="dashboardPage" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>My Dashboard</h1>
+                <p id="userWelcome"></p>
+            </div>
+            <div class="dashboard-stats" id="dashboardStats"></div>
+            <div class="dashboard-section">
+                <h2>My Courses</h2>
+                <div class="courses-grid" id="dashboardCourses"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
