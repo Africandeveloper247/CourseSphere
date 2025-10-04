@@ -170,7 +170,7 @@ function login(email, password) {
 
 function logout() {
     localStorage.removeItem('currentUser');
-    showPage('auth');
+    showPage('landing');
     document.getElementById('navbar').classList.remove('visible');
 }
 
@@ -235,6 +235,7 @@ function showPage(pageName) {
     });
     
     const pageMap = {
+        'landing': 'landingPage',
         'auth': 'authPage',
         'courses': 'coursesPage',
         'courseDetail': 'courseDetailPage',
@@ -243,8 +244,10 @@ function showPage(pageName) {
     
     document.getElementById(pageMap[pageName]).classList.add('active');
     
-    if (pageName !== 'auth') {
+    if (pageName !== 'auth' && pageName !== 'landing') {
         document.getElementById('navbar').classList.add('visible');
+    } else {
+        document.getElementById('navbar').classList.remove('visible');
     }
     
     if (pageName === 'courses') {
@@ -415,7 +418,7 @@ document.addEventListener('DOMContentLoaded', function() {
         showPage('courses');
         renderCourses();
     } else {
-        showPage('auth');
+        showPage('landing');
     }
     
     // Auth tabs
