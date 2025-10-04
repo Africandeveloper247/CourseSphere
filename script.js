@@ -236,6 +236,7 @@ function showPage(pageName) {
     
     const pageMap = {
         'landing': 'landingPage',
+        'welcome': 'welcomePage',
         'auth': 'authPage',
         'courses': 'coursesPage',
         'courseDetail': 'courseDetailPage',
@@ -244,7 +245,7 @@ function showPage(pageName) {
     
     document.getElementById(pageMap[pageName]).classList.add('active');
     
-    if (pageName !== 'auth' && pageName !== 'landing') {
+    if (pageName !== 'auth' && pageName !== 'landing' && pageName !== 'welcome') {
         document.getElementById('navbar').classList.add('visible');
     } else {
         document.getElementById('navbar').classList.remove('visible');
