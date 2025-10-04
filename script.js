@@ -246,6 +246,12 @@ function showPage(pageName) {
     if (pageName !== 'auth') {
         document.getElementById('navbar').classList.add('visible');
     }
+    
+    if (pageName === 'courses') {
+        renderCourses();
+    } else if (pageName === 'dashboard') {
+        renderDashboard();
+    }
 }
 
 function showMessage(elementId, message, type) {
@@ -314,7 +320,7 @@ function showCourseDetail(courseId) {
             </ul>
         </div>
         <div class="course-actions">
-            <button class="btn btn-outline" onclick="showPage('courses')">← Back to Courses</button>
+            <button class="btn btn-outline" onclick="backToCourses()">← Back to Courses</button>
             ${!isEnrolled ? 
                 `<button class="btn btn-primary" onclick="enrollInCourse(${courseId})">Enroll Now</button>` :
                 !isCompleted ?
@@ -325,6 +331,11 @@ function showCourseDetail(courseId) {
     `;
     
     showPage('courseDetail');
+}
+
+function backToCourses() {
+    renderCourses();
+    showPage('courses');
 }
 
 function enrollInCourse(courseId) {
